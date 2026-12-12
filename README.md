@@ -11,9 +11,12 @@
 | **What if someone stops contributing?** | The Scrum Master and team reach out directly first to check in and set a clear catch-up deadline; if non-contribution continues, we document it and report to the instructor. |
 
 ## Team Reflection
-1. Which Agile value from the Manifesto will be hardest for your team, and why?
-2. Which risk did the AI get wrong or exaggerate, and how did you know?
-3. What will your Scrum Master do if a task is stuck in In Progress for too long?
+
+1. **Individuals and interactions over processes and tools** will be hardest for our team because we have heavy coursework schedules and asynchronous availability, making it tempting to rely on quick status updates in chat or GitHub issues rather than having real conversations when priorities or blockers shift. Keeping communication clear and responsive without letting tooling replace direct check-ins will take deliberate effort.
+
+2. **AI exaggerates enterprise-scale failure modes**—such as multi-team deployment outages or complex compliance frameworks—while underestimating practical student-project bottlenecks like uneven weekly availability, scope creep, and basic personal data handling under RA 10173 (Data Privacy Act)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span). We can tell by comparing those generic risks against our actual one-semester scope, team size, and what user data our app realistically collects[span_2](start_span)[span_2](end_span).
+
+3. **If a task stays stuck in In Progress for too long**, our Scrum Master will check in with the assignee during our daily check-in or sooner to identify blockers, help break the task into smaller steps, or coordinate reassigning/re-scoping the work with the team so sprint momentum isn't lost[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span).
 
 
 ## Definition of Done
