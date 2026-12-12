@@ -80,11 +80,3 @@ Because both systems may handle personal or business-sensitive information, the 
 
 ## Privacy Considerations Under RA 10173 (Data Privacy Act of 2012)
 Both project ideas may collect personal information and must be developed with privacy in mind. The team will follow data minimization, explain the purpose of data collection, apply appropriate access restrictions, and use sample information during development and demonstrations. The team should also review applicable requirements under RA 10173 before collecting or handling real users' personal information.
-
-## Team Reflection
-1. **Which Agile value from the Manifesto will be hardest for your team, and why?**
-    - We believe responding to change over following a plan will be the hardest Agile value for our team. Since we are still learning and developing the project, we may discover new requirements or receive suggestions from users that require us to change our original plans. We will need to balance these changes with our sprint schedules to avoid delays and unnecessary additions to the project.
-2. **Which risk did the AI get wrong or exaggerate, and how did you know?**
-    - The AI may have exaggerated the risk of users mistaking the application for professional financial advice. Our planned application focuses on recording expenses, setting budgets, and monitoring savings goals rather than providing investment recommendations or professional financial guidance. However, we still recognize the importance of protecting users' personal and financial information.
-3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
-    - The Scrum Master will communicate with the assigned member to identify what is preventing the task from being completed. If the member needs assistance, the Scrum Master will help coordinate with other teammates, divide the task into smaller steps, or address any technical or scheduling problems. The task's progress will then be monitored and updated on the Scrum board.
