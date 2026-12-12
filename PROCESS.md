@@ -55,3 +55,11 @@ Because both systems may handle personal or business-sensitive information, the 
 1. ---
 2. ---
 3. ---
+
+## Definition of Done
+- [ ] The completed work satisfies all requirements and conditions stated in its GitHub issue.
+- [ ] At least one other team member has checked the work and approved it before it is marked as Done.
+- [ ] All relevant tests have been completed successfully, and no known errors remain in the implemented feature.
+- [ ] The code does not contain exposed passwords, API tokens, or unnecessary personal data.
+- [ ] The README or other relevant documentation has been updated whenever a change affects the project's features, setup, or usage.
+- [ ] Any AI assistance used during the task has been properly documented in `AI_LOG.md`.
