@@ -2,11 +2,11 @@
 ## Choosing a process
 | Question | Idea 1 | Idea 2 |
 |-------------------------------------------------|--------|--------|
-| Are requirements fixed and well understood? | No. Although the main purpose is clear, specific features such as savings goals, budget notifications, and expense analytics still need to be finalized based on user feedback. | --- |
-| Could a failure harm people or break the law? | Yes. Incorrect financial calculations could mislead users about their available money or savings. Exposing personal financial information could also create privacy risks. | --- |
-| Will requirements change as users try it? | Yes. Users may request additional budgeting options, different expense categories, or improvements to the savings tracker after testing the application. | --- |
-| Can users give us feedback often? | Yes. Students and young adults who manage their own allowances or income can regularly test the application and provide feedback about its usefulness. | --- |
-| Will it run as a live online service? | Yes. We plan to develop it as a web application that users can access through a browser to manage their finances. | --- |
+| Are requirements fixed and well understood? | No. Although the main purpose is clear, specific features such as savings goals, budget notifications, and expense analytics still need to be finalized based on user feedback. | No. The basic purpose is clear, but features such as calendar customization, deadline reminders, and task organization may change depending on students' needs. |
+| Could a failure harm people or break the law? | Yes. Incorrect financial calculations could mislead users about their available money or savings. Exposing personal financial information could also create privacy risks. | No, generally. Most failures would cause inconvenience, such as missed reminders or lost task information, rather than directly harming users. However, personal information must still be protected. |
+| Will requirements change as users try it? | Yes. Users may request additional budgeting options, different expense categories, or improvements to the savings tracker after testing the application. | Yes. Students may suggest improvements to task management, scheduling, notifications, and other features after using the application. |
+| Can users give us feedback often? | Yes. Students and young adults who manage their own allowances or income can regularly test the application and provide feedback about its usefulness. | Yes. Students can frequently provide feedback about how they organize assignments, manage deadlines, and track their academic responsibilities. |
+| Will it run as a live online service? | Yes. We plan to develop it as a web application that users can access through a browser to manage their finances. | Yes. We plan to develop it as a web application that students can access through a browser to organize their academic activities. |
 ## Our decision
 **We will use:** Scrum with DevOps habits, with 2-week sprints.
 
@@ -16,3 +16,39 @@ Because both systems may handle personal or business-sensitive information, the 
 ## Sprint dates
 - **Sprint 1:** December 17, 2026 – December 24, 2026
 - **Sprint 2:** December 24, 2026 – December 31, 2026
+
+## Risk review
+
+### Risk Review of Personal Expense Tracker
+| Risk (from AI) | Agree / Disagree / Unsure | Our reason |
+|----------------|---------------------------|------------|
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+
+**Top 3 risks and reduction measures**
+1. ---
+2. ---
+3. ---
+
+### Risk Review of Student Task and Deadline Management System
+| Risk (from AI) | Agree / Disagree / Unsure | Our reason |
+|----------------|---------------------------|------------|
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+| ---  | ---  | --- |
+
+**Top 3 risks and reduction measures**
+1. ---
+2. ---
+3. ---
