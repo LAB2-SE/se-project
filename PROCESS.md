@@ -40,16 +40,16 @@ Because both systems may handle personal or business-sensitive information, the 
 3. ---
 
 ### Risk Review of Student Task and Deadline Management System
-| Risk (from AI) | Agree / Disagree / Unsure | Our reason |
-|----------------|---------------------------|------------|
-| ---  | ---  | --- |
-| ---  | ---  | --- |
-| ---  | ---  | --- |
-| ---  | ---  | --- |
-| ---  | ---  | --- |
-| ---  | ---  | --- |
-| ---  | ---  | --- |
-| ---  | ---  | --- |
+| Risk (from AI)                                      | Agree / Disagree / Unsure | Our reason                                               |
+|----------------                                     |---------------------------|----------------------------------------------------------|
+| Reminders are late, duplicated or never sent        | Agree                     | Reminders are the core value                             |
+| Personal data leak                                  | Agree                     | Accounts and task data are personal.                     |
+| Scope creep                                         | Agree                     | Each is a big feature on its own.                        |
+| Time zone and date bugs cause wrong due dates       | Agree                     | Deadline times at midnight or across daylight settings are easy to get wrong.  |
+| Third-party API limits, changes or approval delays  | Agree                     | Only matters if we add calendar sync.                    |
+| Low adoption                                        | Agree                     | Real risk.                                               |
+| Team members have uneven skills in the chosen stack | Agree                     | Background jobs and notifications are new to most of us. |
+| Schedule slips because of exams and other subjects  | Agree                     | Finals and other deadlines will compete with sprint work.|
 
 **Top 3 risks and reduction measures**
 1. ---
