@@ -1,5 +1,5 @@
 # Team <Team Name>
 
-- **Product Owner:**
+- **Product Owner:** [Jam Marquez] (@jammarquez-dev)
 - **Scrum Master:** [Perez Lyncoln] (@PerezLyncoln) 
 - **Developers:**
