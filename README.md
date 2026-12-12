@@ -10,6 +10,12 @@
 | **What if someone can't finish a task?** | Notify the Scrum Master and post a blocker update on the GitHub issue at least 2 days before the deadline so the team can re-scope or pair up. |
 | **What if someone stops contributing?** | The Scrum Master and team reach out directly first to check in and set a clear catch-up deadline; if non-contribution continues, we document it and report to the instructor. |
 
+## Team Reflection
+1. Which Agile value from the Manifesto will be hardest for your team, and why?
+2. Which risk did the AI get wrong or exaggerate, and how did you know?
+3. What will your Scrum Master do if a task is stuck in In Progress for too long?
+
+
 ## Definition of Done
 - [ ] Meets the acceptance criteria in the issue
 - [ ] Reviewed by at least one other team member
