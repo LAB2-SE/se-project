@@ -62,6 +62,14 @@ Because both systems may handle personal or business-sensitive information, the 
 3. **Scope Creep:** Adding too many features could delay the completion of the planner's essential functions.
     - **Mitigation:** Prioritize task management, deadline tracking, and subject organization. Add optional features only after the core functions are working.
 
+## Risks the AI missed
+### Idea #1: Personal Expense Tracker
+| Missed risk | Why it matters | How to reduce it |
+| Users may enter incorrect or incomplete financial information. | The application depends on user-entered transactions. Missing expenses or incorrect amounts can make the displayed balance misleading. | Add input validation, confirmation messages, and options to edit or delete transactions. |
+### Idea #2: Personal Expense Tracker
+| Missed risk | Why it matters | How to reduce it |
+| Students may forget to update their tasks after completing or changing academic requirements. | Outdated task information can make the planner unreliable and cause confusion about pending assignments. | Provide simple task status controls, such as Pending, In Progress, and Completed, and allow users to update deadlines. |
+
 ## Definition of Done
 - [ ] The completed work satisfies all requirements and conditions stated in its GitHub issue.
 - [ ] At least one other team member has checked the work and approved it before it is marked as Done.
@@ -69,3 +77,14 @@ Because both systems may handle personal or business-sensitive information, the 
 - [ ] The code does not contain exposed passwords, API tokens, or unnecessary personal data.
 - [ ] The README or other relevant documentation has been updated whenever a change affects the project's features, setup, or usage.
 - [ ] Any AI assistance used during the task has been properly documented in `AI_LOG.md`.
+
+## Privacy Considerations Under RA 10173 (Data Privacy Act of 2012)
+Both project ideas may collect personal information and must be developed with privacy in mind. The team will follow data minimization, explain the purpose of data collection, apply appropriate access restrictions, and use sample information during development and demonstrations. The team should also review applicable requirements under RA 10173 before collecting or handling real users' personal information.
+
+## Team Reflection
+1. **Which Agile value from the Manifesto will be hardest for your team, and why?**
+    - We believe responding to change over following a plan will be the hardest Agile value for our team. Since we are still learning and developing the project, we may discover new requirements or receive suggestions from users that require us to change our original plans. We will need to balance these changes with our sprint schedules to avoid delays and unnecessary additions to the project.
+2. **Which risk did the AI get wrong or exaggerate, and how did you know?**
+    - The AI may have exaggerated the risk of users mistaking the application for professional financial advice. Our planned application focuses on recording expenses, setting budgets, and monitoring savings goals rather than providing investment recommendations or professional financial guidance. However, we still recognize the importance of protecting users' personal and financial information.
+3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
+    - The Scrum Master will communicate with the assigned member to identify what is preventing the task from being completed. If the member needs assistance, the Scrum Master will help coordinate with other teammates, divide the task into smaller steps, or address any technical or scheduling problems. The task's progress will then be monitored and updated on the Scrum board.
