@@ -1,4 +1,4 @@
-# Team <Team Name>
+# Team SELAB
 
 - **Product Owner:** [Jam Marquez] (@jammarquez-dev)
 - **Scrum Master:** [Perez Lyncoln] (@PerezLyncoln) 
