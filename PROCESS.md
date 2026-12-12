@@ -41,7 +41,7 @@ Because both systems may handle personal or business-sensitive information, the 
 
 ### Risk Review of Student Task and Deadline Management System
 | Risk (from AI)                                      | Agree / Disagree / Unsure | Our reason                                               |
-|----------------                                     |---------------------------|----------------------------------------------------------|
+|-----------------------------------------------------|---------------------------|----------------------------------------------------------|
 | Reminders are late, duplicated or never sent        | Agree                     | Reminders are the core value                             |
 | Personal data leak                                  | Agree                     | Accounts and task data are personal.                     |
 | Scope creep                                         | Agree                     | Each is a big feature on its own.                        |
