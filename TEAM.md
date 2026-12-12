@@ -2,4 +2,4 @@
 
 - **Product Owner:** [Jam Marquez] (@jammarquez-dev)
 - **Scrum Master:** [Perez Lyncoln] (@PerezLyncoln) 
-- **Developers:**
+- **Developers:** [John Benedict Andaya] (@johnbenedictandaya) 
