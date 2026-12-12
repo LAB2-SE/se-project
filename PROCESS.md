@@ -52,9 +52,9 @@ Because both systems may handle personal or business-sensitive information, the 
 | Schedule slips because of exams and other subjects  | Agree                     | Finals and other deadlines will compete with sprint work.|
 
 **Top 3 risks and reduction measures**
-1. ---
-2. ---
-3. ---
+1. Reminders late, duplicated or never sent - Keep reminder logic simple and tested
+2. Personal data leak (RA 10173) - Collect only name, email and tasks, hash passwords and use fake data in testing.
+3. Scope creep (calendar sync, LMS, group sharing) - MVP is tasks, due dates, reminders and a dashboard. 
 
 ## Definition of Done
 - [ ] The completed work satisfies all requirements and conditions stated in its GitHub issue.
