@@ -70,13 +70,5 @@ Because both systems may handle personal or business-sensitive information, the 
 | Missed risk | Why it matters | How to reduce it |
 | Students may forget to update their tasks after completing or changing academic requirements. | Outdated task information can make the planner unreliable and cause confusion about pending assignments. | Provide simple task status controls, such as Pending, In Progress, and Completed, and allow users to update deadlines. |
 
-## Definition of Done
-- [ ] The completed work satisfies all requirements and conditions stated in its GitHub issue.
-- [ ] At least one other team member has checked the work and approved it before it is marked as Done.
-- [ ] All relevant tests have been completed successfully, and no known errors remain in the implemented feature.
-- [ ] The code does not contain exposed passwords, API tokens, or unnecessary personal data.
-- [ ] The README or other relevant documentation has been updated whenever a change affects the project's features, setup, or usage.
-- [ ] Any AI assistance used during the task has been properly documented in `AI_LOG.md`.
-
 ## Privacy Considerations Under RA 10173 (Data Privacy Act of 2012)
 Both project ideas may collect personal information and must be developed with privacy in mind. The team will follow data minimization, explain the purpose of data collection, apply appropriate access restrictions, and use sample information during development and demonstrations. The team should also review applicable requirements under RA 10173 before collecting or handling real users' personal information.
