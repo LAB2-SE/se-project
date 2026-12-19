@@ -18,9 +18,9 @@ The team selected this item as the reference because it represents a basic and u
 
 | Backlog item | Proposed estimate |
 |---|---:|
-| #1 Add an income transaction | 3 |
+| #1 Add an income transaction (reference) | 2 |
 | #2 Add an expense transaction | 3 |
-| #3 View transaction history (reference) | 2 |
+| #3 View transaction history | 2 |
 | #4 Edit a transaction | 5 |
 | #5 Delete a transaction | 3 |
 | #6 View income, expense, and balance summary | 5 |
