@@ -35,7 +35,7 @@ Out of scope (for now):
 - January 28, 2027 (end of Sprint 5).
 
 **Team:** 4 members: 
-- Marquez, Jam (Product Owner), Perez, Lyncoln (Scrum Master), Andaya, John Benedict, Isagani, Rubio (Developers). Weekly hours per member are still to be confirmed based on each member's class and personal schedule.
+- Marquez, Jam (Product Owner), Perez, Lyncoln (Scrum Master), Andaya, John Benedict, Isagani, Rubio (Developers). Roughly 4-6 hours per week each during regular weeks; lesser hours per week during exams.
 
 **Tools:** 
 - GitHub Issues and Project Board for work tracking, Messenger for quick coordination, Discord for live meetings, and code reviews before completion. 

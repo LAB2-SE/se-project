@@ -15,7 +15,7 @@ Because both systems may handle personal or business-sensitive information, the 
 
 ## Sprint dates
 - **Sprint 1:** December 17, 2026 – December 30, 2026
-- **Sprint 2:** December 31, 2026 – December 13, 2026
+- **Sprint 2:** December 31, 2026 – January 13, 2027
 - **Sprint 3:** January 14, 2027 – January 27, 2027
 
 ## Risk review

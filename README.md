@@ -34,18 +34,18 @@
 
 **2. Which risk in your register worries you most, and what will its owner do this sprint?**
 
-   **Incorrect Financial Calculations** worries us the most because our app's core value depends on accurate balances and savings totals, and even a small rounding or update bug would mislead users and reduce their trust. This sprint, Product Owner **Jam Marquez** (`@jammarquez-dev`) and the developers will define clear math rules in the acceptance criteria and manually verify totals against expected results whenever transactions are added, edited, or deleted.
+   **Incorrect Financial Calculations** worries us the most because our app's core value depends on accurate balances and savings totals, and even a small rounding or update bug would mislead users and reduce their trust. This sprint, risk owner **John Benedict Andaya** (`@johnbenedictandaya`) and developer **Isagani Rubio** will define clear math rules in the acceptance criteria and manually verify totals against expected results whenever transactions are added, edited, or deleted.
 
 **3. If Sprint 1 falls behind, what will your team cut or change first?**
 
-   If Sprint 1 falls behind, we will protect our core MVP—manual expense tracking, category budgets, financial goals, and savings progress—and defer optional features like advanced analytics or extra UI polish to a later sprint. Scrum Master **Perez Lyncoln** (`@PerezLyncoln`) will also flag blockers early during our daily check-ins and split or re-scope oversized tasks so the team can still complete a working increment by December 24.
+   If Sprint 1 falls behind, we will protect our core MVP—manual expense tracking, category budgets, financial goals, and savings progress—and defer optional features like advanced analytics or extra UI polish to a later sprint. Scrum Master **Perez Lyncoln** (`@PerezLyncoln`) will also flag blockers early during our daily check-ins and split or re-scope oversized tasks so the team can still complete a working increment by December 30.
 
    
 ## SPRINT 1 Roles:
 - **Product Owner:** [Jam Marquez] (@jammarquez-dev)
-- **Scrum Master:** [Perez Lyncoln] (@PerezLyncoln) 
+- **Scrum Master:** [Lyncoln Perez] (@PerezLyncoln) 
 - **Developers:** [John Benedict Andaya] (@johnbenedictandaya) 
-- **Developers:** [Isagani Rubio] (@RubioIsagani)
+- **Developers:** [Isagani C. Rubio Jr.] (@RubioIsagani)
 
 ## Definition of Done
 - [ ] Meets the acceptance criteria in the issue
