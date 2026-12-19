@@ -1,11 +1,11 @@
-**Reference item:**  #1 Add an income transaction  = **2 story points**.
+# Estimates
+**Reference item:** #1 Add an income transaction = **2 points**
 
 The team selected this item as the reference because it represents a basic and understandable transaction process. It involves entering income details, validating the required information, and saving the transaction. Since the functionality is relatively straightforward and has a clear expected outcome, it provides a suitable baseline for comparing the complexity of other backlog items.
 
-## Planning poker discussion log
 
-| Item | First votes | Proposed team final | What the discussion should confirm |
-|---|---|---:|---|
+| Item | First votes          | Final | What the discussion uncovered      |
+|------|----------------------|-------|------------------------------------|
 | #2 Add an expense transaction | 2, 3, 5, 3 | 3 | Whether it reuses the income form and data workflow, with expense-specific categorization. |
 | #3 View transaction history | 2, 3, 5, 3 | 3 | Comparable complexity to adding income, since it retrieves and displays saved transactions. |
 | #4 Edit a transaction | 3, 5, 8, 5 | 5 | Loading existing values and recalculating summaries after an edit. |
@@ -34,4 +34,3 @@ The team selected this item as the reference because it represents a basic and u
 | #13 View savings goal progress | 3 |
 | #14 Edit a savings goal | 5 |
 | #15 Delete a savings goal | 3 |
-
