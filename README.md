@@ -25,6 +25,21 @@
 3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
 
    **If a task stays stuck in In Progress for too long**, our Scrum Master will check in with the assignee during our daily check-in or sooner to identify blockers, help break the task into smaller steps, or coordinate reassigning/re-scoping the work with the team so sprint momentum isn't lost.
+
+## Planning Reflection
+
+**1. Which estimate is your team least sure about, and why?**
+
+   Our team is least sure about the 5-point estimates for the items where our first votes were spread from 3 to 8—especially **#6 View income, expense, and balance summary**, **#7 Filter transactions by date**, and **#9 Set a monthly category budget**. Those items depend on period-boundary rules (such as monthly resets and start/end dates) and how summaries recalculate after edits or deletions, which could be simpler or trickier once we implement them. We will know for sure once we finish the underlying transaction workflow and test edge cases.
+
+**2. Which risk in your register worries you most, and what will its owner do this sprint?**
+
+   **Incorrect Financial Calculations** worries us the most because our app's core value depends on accurate balances and savings totals, and even a small rounding or update bug would mislead users and reduce their trust. This sprint, Product Owner **Jam Marquez** (`@jammarquez-dev`) and the developers will define clear math rules in the acceptance criteria and manually verify totals against expected results whenever transactions are added, edited, or deleted.
+
+**3. If Sprint 1 falls behind, what will your team cut or change first?**
+
+   If Sprint 1 falls behind, we will protect our core MVP—manual expense tracking, category budgets, financial goals, and savings progress—and defer optional features like advanced analytics or extra UI polish to a later sprint. Scrum Master **Perez Lyncoln** (`@PerezLyncoln`) will also flag blockers early during our daily check-ins and split or re-scope oversized tasks so the team can still complete a working increment by December 24.
+
    
 ## SPRINT 1 Roles:
 - **Product Owner:** [Jam Marquez] (@jammarquez-dev)
