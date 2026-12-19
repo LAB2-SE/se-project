@@ -3,7 +3,6 @@
 
 The team selected this item as the reference because it represents a basic and understandable transaction process. It involves entering income details, validating the required information, and saving the transaction. Since the functionality is relatively straightforward and has a clear expected outcome, it provides a suitable baseline for comparing the complexity of other backlog items.
 
-
 | Item | First votes          | Final | What the discussion uncovered      |
 |------|----------------------|-------|------------------------------------|
 | #2 Add an expense transaction | 2, 3, 5, 3 | 3 | Whether it reuses the income form and data workflow, with expense-specific categorization. |

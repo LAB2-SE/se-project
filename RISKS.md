@@ -1,8 +1,10 @@
+# Risk Register
+
 Scoring: Likelihood (L) and Impact (I) use 1–3. Score = L × I.
 1 = Low, 2 = Medium, 3 = High.
 
 | # | Risk | Type | L | I | Score | Response | Owner | Warning sign |
-|---|---|---|---:|---:|---:|---|---|---|
+|---|------|------|---|---|-------|----------|-------|--------------|
 | 1 | Incorrect financial calculations may show users an inaccurate balance or savings progress, especially after transactions are edited or deleted. | Technical | 2 | 3 | 6 | **Mitigate:** Define calculation rules and test income, expenses, edits, deletions, date ranges, and rounding against manually calculated expected results. | ----- | Dashboard totals do not match the transaction list or manual calculations. |
 | 2 | Personal financial information may be exposed through weak access restrictions, careless sharing, or real data used in demonstrations. | Legal/Privacy | 2 | 3 | 6 | **Mitigate:** Collect only necessary information, restrict access, avoid exposing credentials, and use sample financial records in development and demonstrations. | ----- | Real financial details appear in screenshots, commits, test data, or publicly accessible pages. |
 | 3 | Scope creep may prevent the team from completing the essential expense tracking and savings features within the project deadline. | Schedule | 3 | 3 | 9 | **Avoid:** Keep the MVP limited to transaction tracking, basic summaries, category budgets, and savings goals. Move advanced charts and optional features to a later backlog. | ----- | New features are repeatedly added before the existing high-priority items are completed. |

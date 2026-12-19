@@ -1,5 +1,7 @@
 # se-project
 
+
+
 ## Team Rules
 | Question | Answer |
 | :--- | :--- |
@@ -23,7 +25,12 @@
 3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
 
    **If a task stays stuck in In Progress for too long**, our Scrum Master will check in with the assignee during our daily check-in or sooner to identify blockers, help break the task into smaller steps, or coordinate reassigning/re-scoping the work with the team so sprint momentum isn't lost.
-
+   
+## SPRINT 1 Roles:
+- **Product Owner:** [Jam Marquez] (@jammarquez-dev)
+- **Scrum Master:** [Perez Lyncoln] (@PerezLyncoln) 
+- **Developers:** [John Benedict Andaya] (@johnbenedictandaya) 
+- **Developers:** [Isagani Rubio] (@RubioIsagani)
 
 ## Definition of Done
 - [ ] Meets the acceptance criteria in the issue
